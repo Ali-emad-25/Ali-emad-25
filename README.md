@@ -59,8 +59,8 @@ I'm a Flutter Developer passionate about building mobile applications with clean
 ## GitHub Stats
 
 <p align="center">
-  <img src="[https://github-readme-stats.vercel.app/api?username=Ali-emad-25&show_icons=true&hide_border=true&theme=github_dark](https://github-readme-stats.vercel.app/api?username=Ali-emad-25\&show_icons=true\&hide_border=true\&theme=github_dark)" height="165" alt="GitHub Stats">
-  <img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ali-emad-25&layout=compact&hide_border=true&theme=github_dark](https://github-readme-stats.vercel.app/api/top-langs/?username=Ali-emad-25\&layout=compact\&hide_border=true\&theme=github_dark)" height="165" alt="Top Languages">
+  <img src="https://github-readme-stats.vercel.app/api?username=Ali-emad-25&show_icons=true&hide_border=true&theme=github_dark" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ali-emad-25&layout=compact&hide_border=true&theme=github_dark" height="165" alt="Top Languages" />
 </p>
 
 ---
@@ -68,10 +68,12 @@ I'm a Flutter Developer passionate about building mobile applications with clean
 ## Connect With Me
 
 <p align="center">
-<a href="[https://github.com/Ali-emad-25](https://github.com/Ali-emad-25)">
-<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">
-</a>
-www.linkedin.com/in/ali-emad-dev
+  <a href="https://github.com/Ali-emad-25">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 </p>
 
 ---
