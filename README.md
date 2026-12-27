@@ -59,8 +59,16 @@ I'm a Flutter Developer passionate about building mobile applications with clean
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ali-emad-25&show_icons=true&hide_border=true&theme=github_dark" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ali-emad-25&layout=compact&hide_border=true&theme=github_dark" height="165" alt="Top Languages" />
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=Ali-emad-25&show_icons=true&hide_border=true&theme=github_dark"
+    height="165"
+    alt="GitHub Stats"
+  />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ali-emad-25&layout=compact&hide_border=true&theme=github_dark"
+    height="165"
+    alt="Top Languages"
+  />
 </p>
 
 ---
