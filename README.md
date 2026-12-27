@@ -56,28 +56,6 @@ I'm a Flutter Developer passionate about building mobile applications with clean
 
 ---
 
-## Featured Projects
-
-### PRIME – E-Commerce App
-
-A modern e-commerce application offering product browsing, search, product details, shopping cart, and wishlist management.
-
-**Tech Stack:** Flutter, Dart, BLoC, Clean Architecture, Dio, REST API.
-
-### Evently – Event Organizer App
-
-A personal event organizer that helps users create, manage, search, and save their important events.
-
-**Tech Stack:** Flutter, Dart, Provider, Firebase Authentication, Cloud Firestore.
-
-### MovieVerse – Movie Discovery App
-
-A movie and TV discovery application that allows users to explore content, discover movies, and manage their saved titles.
-
-**Tech Stack:** Flutter, Dart, Cubit, TMDB API, Firebase Authentication.
-
----
-
 ## GitHub Stats
 
 <p align="center">
