@@ -1,90 +1,81 @@
-Hi, I'm Ali Emad 👋
+# Hi, I'm Ali Emad 👋
 
-Flutter Mobile Application Developer
+### Flutter Mobile Application Developer
 
 I build modern, responsive, and user-friendly mobile applications using Flutter and Dart, focusing on clean code, scalable architecture, and great user experiences.
 
-About Me
+---
+
+## About Me
 
 I'm a Flutter Developer passionate about turning ideas into functional and engaging mobile applications.
 
-💙 Specialized in Flutter & Dart development.
+- 💙 Specialized in Flutter & Dart development.
+- 🏗️ Applying Clean Architecture to build maintainable applications.
+- 🔥 Integrating Firebase services and RESTful APIs.
+- 🎨 Building responsive interfaces with custom widgets and animations.
+- 📚 Continuously learning and improving my development skills.
 
-🏗️ Applying Clean Architecture to build maintainable applications.
+---
 
-🔥 Integrating Firebase services and RESTful APIs.
+## Technical Skills
 
-🎨 Building responsive interfaces with custom widgets and animations.
+**Languages & Frameworks**
 
-📚 Continuously learning and improving my development skills.
+- Dart
+- Flutter
 
-Technical Skills
+**State Management**
 
-Languages & Frameworks
+- BLoC / Cubit
 
-Dart
+**Architecture & Development**
 
-Flutter
+- Clean Architecture
+- MVVM / MVC
+- Responsive UI
+- Custom Widgets & Animations
 
-State Management
+**Backend & Database**
 
-BLoC / Cubit
+- Firebase Authentication
+- Cloud Firestore
+- RESTful APIs
+- Dio
+- SQLite
+- Hive
 
-Architecture & Development
+**Tools & Platforms**
 
-Clean Architecture
+- Git & GitHub
+- Android Studio
+- Visual Studio Code
+- Postman
+- Figma
 
-MVVM / MVC
+---
 
-Responsive UI
+## Featured Projects
 
-Custom Widgets & Animations
-
-Backend & Database
-
-Firebase Authentication
-
-Cloud Firestore
-
-RESTful APIs
-
-Dio
-
-SQLite
-
-Hive
-
-Tools & Platforms
-
-Git & GitHub
-
-Android Studio
-
-Visual Studio Code
-
-Postman
-
-Figma
-
-Featured Projects
-
-🛍️ Prime
+### 🛍️ Prime
 
 E-commerce mobile application built with Flutter, featuring product browsing, authentication, shopping cart, and a modern shopping experience.
 
-🎬 MovieVerse
+### 🎬 MovieVerse
 
 Movie and TV show discovery application built with Flutter, integrating TMDB API and Firebase Authentication.
 
-Developed as a complete project during the Digital Egypt Pioneers Initiative (DEPI).
+*Developed as a complete project during the Digital Egypt Pioneers Initiative (DEPI).*
 
-📅 Evently
+### 📅 Evently
 
 Event management mobile application built with Flutter.
 
-Completed as an assignment during my learning journey at Route Academy.
+*Completed as an assignment during my learning journey at Route Academy.*
 
-GitHub Stats
+---
+
+## GitHub Stats
 
 <p align="center">
   <img
@@ -99,7 +90,7 @@ GitHub Stats
   />
 </p>
 
-Connect With Me
+## Connect With Me
 
 <p align="center">   <a href="https://www.linkedin.com/in/ali-emad-dev" target="_blank">     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />   </a>   <a href="mailto:ali.emad.work25@gmail.com">     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />   </a>   <a href="https://www.upwork.com/freelancers/~015c2e672a0bc6c8ad">     <img src="https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" />   </a> </p>
 
