@@ -1,3 +1,5 @@
+<!-- ==================== HEADER ==================== -->
+
 <p align="center">
   <img src="assets/github-banner.png" width="100%" alt="Ali Emad - Flutter Mobile Application Developer" />
 </p>
@@ -10,47 +12,70 @@
   Building responsive, reliable, and user-friendly mobile applications with Flutter & Dart.
 </p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-Mobile_Development-02569B?style=flat-square&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Dart-Programming-0175C2?style=flat-square&logo=dart&logoColor=white" />
+  <img src="https://img.shields.io/badge/Clean-Architecture-00A6A6?style=flat-square" />
+</p>
 
-## 👨‍💻 About Me
+<br/>
 
-I believe good mobile apps need three things: a great user experience, clean code, and a product that solves a real problem.
+<!-- ==================== ABOUT ==================== -->
 
-I'm Ali Emad, a Flutter Mobile Developer. I graduated from Borg El Arab Technological University, Faculty of Industry and Energy, specializing in Software Development within the Information Technology Department.
+<h2>👨‍💻 About Me</h2>
 
-I completed a six-month Mobile App Development program at Route Academy, covering Flutter and Android development, and a five-month training program through the Digital Egypt Pioneers Initiative (DEPI), focused on cross-platform mobile development with Flutter.
+<p>
+  I believe good mobile apps need three things: a great user experience, clean code, and a product that solves a real problem.
+</p>
 
-I enjoy turning ideas and designs into responsive, reliable, and user-friendly mobile apps. I focus on writing clean and organized code that is easy to maintain and improve.
+<p>
+  I'm Ali Emad, a Flutter Mobile Developer. I graduated from Borg El Arab Technological University, Faculty of Industry and Energy, specializing in Software Development within the Information Technology Department.
+</p>
 
-Currently, I'm looking forward to contributing to real-world products and working with development teams.
+<p>
+  I completed a six-month Mobile App Development program at Route Academy, covering Flutter and Android development, and a five-month training program through the Digital Egypt Pioneers Initiative (DEPI), focused on cross-platform mobile development with Flutter.
+</p>
 
----
+<p>
+  I enjoy turning ideas and designs into responsive, reliable, and user-friendly mobile apps. I focus on writing clean and organized code that is easy to maintain and improve.
+</p>
 
-## 🛠️ Technical Skills
+<p>
+  Currently, I'm looking forward to contributing to real-world products and working with development teams.
+</p>
 
-**Languages & Frameworks**
+<br/>
+
+<!-- ==================== SKILLS ==================== -->
+
+<h2>🛠️ Technical Skills</h2>
+
+<h3>Languages & Frameworks</h3>
 
 <p>
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
 </p>
 
-**State Management**
+<h3>State Management</h3>
 
 <p>
   <img src="https://img.shields.io/badge/BLoC-00A6A6?style=for-the-badge&logo=bloc&logoColor=white" alt="BLoC" />
   <img src="https://img.shields.io/badge/Cubit-00A6A6?style=for-the-badge&logo=flutter&logoColor=white" alt="Cubit" />
 </p>
 
-**Architecture & Development**
+<h3>Architecture & Development</h3>
 
-- Clean Architecture
-- MVVM / MVC
-- Responsive UI
-- Custom Widgets & Animations
-- Form Validation
+<p>
+  <img src="https://img.shields.io/badge/Clean_Architecture-333333?style=flat-square" />
+  <img src="https://img.shields.io/badge/MVVM%20%2F%20MVC-333333?style=flat-square" />
+  <img src="https://img.shields.io/badge/Responsive_UI-333333?style=flat-square" />
+  <img src="https://img.shields.io/badge/Custom_Widgets-333333?style=flat-square" />
+  <img src="https://img.shields.io/badge/Animations-333333?style=flat-square" />
+  <img src="https://img.shields.io/badge/Form_Validation-333333?style=flat-square" />
+</p>
 
-**Backend & Database**
+<h3>Backend & Database</h3>
 
 <p>
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
@@ -60,7 +85,7 @@ Currently, I'm looking forward to contributing to real-world products and workin
   <img src="https://img.shields.io/badge/Hive-FFC107?style=for-the-badge" alt="Hive" />
 </p>
 
-**Tools**
+<h3>Tools</h3>
 
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
@@ -71,29 +96,44 @@ Currently, I'm looking forward to contributing to real-world products and workin
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
 </p>
 
----
+<br/>
 
-## 🚀 Featured Projects
+<!-- ==================== PROJECTS ==================== -->
 
-### 🛍️ Prime
+<h2>🚀 Featured Projects</h2>
 
-A modern e-commerce application built with Flutter, featuring product browsing, authentication, shopping cart, and a clean shopping experience.
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🛍️ Prime</h3>
+      <p>
+        A modern e-commerce application built with Flutter, featuring product browsing, authentication, shopping cart, and a clean shopping experience.
+      </p>
+    </td>
+    <td width="50%">
+      <h3>🎬 MovieVerse</h3>
+      <p>
+        A movie and TV show discovery application built with Flutter, integrating TMDB API and Firebase Authentication.
+      </p>
+      <p><em>Developed as a complete project during the Digital Egypt Pioneers Initiative (DEPI).</em></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <h3>📅 Evently</h3>
+      <p>
+        An event management application built with Flutter, featuring event browsing and management.
+      </p>
+      <p><em>Completed as an assignment during my learning journey at Route Academy.</em></p>
+    </td>
+  </tr>
+</table>
 
-### 🎬 MovieVerse
+<br/>
 
-A movie and TV show discovery application built with Flutter, integrating TMDB API and Firebase Authentication.
+<!-- ==================== GITHUB STATS ==================== -->
 
-*Developed as a complete project during the Digital Egypt Pioneers Initiative (DEPI).*
-
-### 📅 Evently
-
-An event management application built with Flutter, featuring event browsing and management.
-
-*Completed as an assignment during my learning journey at Route Academy.*
-
----
-
-## 📊 GitHub Stats
+<h2>📊 GitHub Stats</h2>
 
 <p align="center">
   <img
@@ -108,9 +148,11 @@ An event management application built with Flutter, featuring event browsing and
   />
 </p>
 
----
+<br/>
 
-## 🤝 Connect With Me
+<!-- ==================== CONTACT ==================== -->
+
+<h2 align="center">🤝 Connect With Me</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ali-emad-dev" target="_blank">
@@ -123,6 +165,8 @@ An event management application built with Flutter, featuring event browsing and
     <img src="https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" />
   </a>
 </p>
+
+<br/>
 
 <p align="center">
   <strong>Building. Learning. Creating. 💙</strong>
