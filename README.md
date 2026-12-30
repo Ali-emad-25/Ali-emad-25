@@ -1,113 +1,108 @@
-# Hi, I'm Ali Emad 👋
+Hi, I'm Ali Emad 👋
 
-### Flutter Mobile Application Developer
+Flutter Mobile Application Developer
 
 I build modern, responsive, and user-friendly mobile applications using Flutter and Dart, focusing on clean code, scalable architecture, and great user experiences.
 
----
-
-## About Me
+About Me
 
 I'm a Flutter Developer passionate about turning ideas into functional and engaging mobile applications.
 
-- 💙 Specialized in Flutter & Dart development.
-- 🏗️ Applying Clean Architecture to build maintainable applications.
-- 🔥 Integrating Firebase services and RESTful APIs.
-- 🎨 Building responsive interfaces with custom widgets and animations.
-- 📚 Continuously learning and improving my development skills.
+💙 Specialized in Flutter & Dart development.
 
----
+🏗️ Applying Clean Architecture to build maintainable applications.
 
-## Technical Skills
+🔥 Integrating Firebase services and RESTful APIs.
 
-**Languages & Frameworks**
+🎨 Building responsive interfaces with custom widgets and animations.
 
-- Dart
-- Flutter
+📚 Continuously learning and improving my development skills.
 
-**State Management**
+Technical Skills
 
-- BLoC / Cubit
+Languages & Frameworks
 
-**Architecture & Development**
+Dart
 
-- Clean Architecture
-- MVVM / MVC
-- Responsive UI
-- Custom Widgets & Animations
+Flutter
 
-**Backend & Database**
+State Management
 
-- Firebase Authentication
-- Cloud Firestore
-- RESTful APIs
-- Dio
-- SQLite
-- Hive
+BLoC / Cubit
 
-**Tools & Platforms**
+Architecture & Development
 
-- Git & GitHub
-- Android Studio
-- Visual Studio Code
-- Postman
-- Figma
+Clean Architecture
 
----
+MVVM / MVC
 
-## Featured Projects
+Responsive UI
 
-### 🛍️ Prime
+Custom Widgets & Animations
+
+Backend & Database
+
+Firebase Authentication
+
+Cloud Firestore
+
+RESTful APIs
+
+Dio
+
+SQLite
+
+Hive
+
+Tools & Platforms
+
+Git & GitHub
+
+Android Studio
+
+Visual Studio Code
+
+Postman
+
+Figma
+
+Featured Projects
+
+🛍️ Prime
 
 E-commerce mobile application built with Flutter, featuring product browsing, authentication, shopping cart, and a modern shopping experience.
 
-### 🎬 MovieVerse
+🎬 MovieVerse
 
 Movie and TV show discovery application built with Flutter, integrating TMDB API and Firebase Authentication.
 
-*Developed as a complete project during the Digital Egypt Pioneers Initiative (DEPI).*
+Developed as a complete project during the Digital Egypt Pioneers Initiative (DEPI).
 
-### 📅 Evently
+📅 Evently
 
 Event management mobile application built with Flutter.
 
-*Completed as an assignment during my learning journey at Route Academy.*
+Completed as an assignment during my learning journey at Route Academy.
 
----
-
-## GitHub Stats
+GitHub Stats
 
 <p align="center">
-<img
-src="[https://github-stats-extended.vercel.app/api?username=Ali-emad-25&show_icons=true&hide_border=true&theme=github_dark](https://github-stats-extended.vercel.app/api?username=Ali-emad-25\&show_icons=true\&hide_border=true\&theme=github_dark)"
-height="165"
-alt="GitHub Stats"
->
-<img
-src="[https://github-stats-extended.vercel.app/api/top-langs/?username=Ali-emad-25&layout=compact&hide_border=true&theme=github_dark](https://github-stats-extended.vercel.app/api/top-langs/?username=Ali-emad-25\&layout=compact\&hide_border=true\&theme=github_dark)"
-height="165"
-alt="Top Languages"
-/>
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=Ali-emad-25&show_icons=true&hide_border=true&theme=github_dark"
+    height="165"
+    alt="GitHub Stats"
+  />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ali-emad-25&layout=compact&hide_border=true&theme=github_dark"
+    height="165"
+    alt="Top Languages"
+  />
 </p>
 
----
+Connect With Me
 
-## Connect With Me
+<p align="center">   <a href="https://www.linkedin.com/in/ali-emad-dev" target="_blank">     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />   </a>   <a href="mailto:ali.emad.work25@gmail.com">     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />   </a>   <a href="https://www.upwork.com/freelancers/~015c2e672a0bc6c8ad">     <img src="https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" />   </a> </p>
 
-<p align="center"> 
-  <a href="[https://www.linkedin.com/in/ali-emad-dev](https://www.linkedin.com/in/ali-emad-dev)" target="\_blank"> 
-    <img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
-  </a>
-  <a href="mailto\:ali.emad.work25\@gmail.com">
-    <img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />
-  </a>
-  <a href="[https://www.upwork.com/freelancers/\~015c2e672a0bc6c8ad](https://www.upwork.com/freelancers/~015c2e672a0bc6c8ad)">
-    <img src="[https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white](https://img.shields.io/badge/Upwork-14A800?style=for-the-badge\&logo=upwork\&logoColor=white)" alt="Upwork" />
-  </a>
+<p align="center">
+  <strong>Building. Learning. Creating. 💙</strong>
 </p>
-
----
-
-\<p align="center">
-&#x20; \<strong>Building. Learning. Creating. 💙\</strong>
-\</p>
