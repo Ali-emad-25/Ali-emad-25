@@ -58,8 +58,8 @@
     <td width="50%" valign="top">
       <h3>State Management</h3>
       <p>
-        <img src="https://img.shields.io/badge/BLoC-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="BLoC" />
-        <img src="https://img.shields.io/badge/Cubit-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Cubit" />
+        <img src="https://img.shields.io/badge/BLoC-00A6A6?style=flat-square&logo=bloc&logoColor=white" alt="BLoC" />
+        <img src="https://img.shields.io/badge/Cubit-00A6A6?style=flat-square&logo=flutter&logoColor=white" alt="Cubit" />
         <img src="https://img.shields.io/badge/Provider-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Provider" />
       </p>
     </td>
