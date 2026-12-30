@@ -120,7 +120,7 @@
       </p>
       <p>
         <a href="https://github.com/Ali-emad-25/Prime">
-          <img src="https://img.shields.io/badge/View_Repository-6C3483?style=for-the-badge&logo=github&logoColor=white" alt="View Prime Repository" />
+          <img src="https://img.shields.io/badge/View_Repository-64748B?style=for-the-badge&logo=github&logoColor=white" alt="View Prime Repository" />
         </a>
       </p>
     </td>
