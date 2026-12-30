@@ -98,38 +98,66 @@
 
 <br/>
 
-<!-- ==================== PROJECTS ==================== -->
+<!-- ==================== FEATURED PROJECTS ==================== -->
 
 <h2>🚀 Featured Projects</h2>
 
 <table>
   <tr>
-    <td width="50%">
-      <h3>🛍️ Prime</h3>
+    <td width="100%">
+      <h3>
+        <img src="assets/prime.png" width="32" height="32" align="center" alt="Prime Logo" />
+        <a href="https://github.com/Ali-emad-25/Prime">Prime</a>
+      </h3>
       <p>
-        A modern e-commerce application built with Flutter, featuring product browsing, authentication, shopping cart, and a clean shopping experience.
+        A modern e-commerce application built with Flutter, featuring product browsing,
+        authentication, shopping cart, and a clean shopping experience.
       </p>
-    </td>
-    <td width="50%">
-      <h3>🎬 MovieVerse</h3>
       <p>
-        A movie and TV show discovery application built with Flutter, integrating TMDB API and Firebase Authentication.
+        <a href="https://github.com/Ali-emad-25/Prime">
+          <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Prime Repository" />
+        </a>
       </p>
-      <p><em>Developed as a complete project during the Digital Egypt Pioneers Initiative (DEPI).</em></p>
     </td>
   </tr>
+
   <tr>
-    <td colspan="2">
-      <h3>📅 Evently</h3>
+    <td width="100%">
+      <h3>
+        <img src="assets/movieverse.png" width="32" height="32" align="center" alt="MovieVerse Logo" />
+        <a href="https://github.com/Ali-emad-25/MovieVerse">MovieVerse</a>
+      </h3>
+      <p>
+        A movie and TV show discovery application built with Flutter, integrating TMDB API
+        and Firebase Authentication.
+      </p>
+      <p><em>Developed as a complete project during the Digital Egypt Pioneers Initiative (DEPI).</em></p>
+      <p>
+        <a href="https://github.com/Ali-emad-25/MovieVerse">
+          <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View MovieVerse Repository" />
+        </a>
+      </p>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="100%">
+      <h3>
+        <img src="assets/evently.png" width="32" height="32" align="center" alt="Evently Logo" />
+        <a href="https://github.com/Ali-emad-25/Evently">Evently</a>
+      </h3>
       <p>
         An event management application built with Flutter, featuring event browsing and management.
       </p>
       <p><em>Completed as an assignment during my learning journey at Route Academy.</em></p>
+      <p>
+        <a href="https://github.com/Ali-emad-25/Evently">
+          <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Evently Repository" />
+        </a>
+      </p>
     </td>
   </tr>
 </table>
-
-<br/>
 
 <!-- ==================== GITHUB STATS ==================== -->
 
