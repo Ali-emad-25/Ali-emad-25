@@ -107,7 +107,7 @@
     <td width="100%">
       <h3>
         <img src="assets/prime.png" width="32" height="32" align="center" alt="Prime Logo" />
-        <a href="https://github.com/Ali-emad-25/Prime">Prime</a>
+        Prime
       </h3>
       <p>
         A modern e-commerce application built with Flutter, featuring product browsing,
@@ -125,7 +125,7 @@
     <td width="100%">
       <h3>
         <img src="assets/movieverse.png" width="32" height="32" align="center" alt="MovieVerse Logo" />
-        <a href="https://github.com/Ali-emad-25/MovieVerse">MovieVerse</a>
+        MovieVerse
       </h3>
       <p>
         A movie and TV show discovery application built with Flutter, integrating TMDB API
@@ -144,7 +144,7 @@
     <td width="100%">
       <h3>
         <img src="assets/evently.png" width="32" height="32" align="center" alt="Evently Logo" />
-        <a href="https://github.com/Ali-emad-25/Evently">Evently</a>
+        Evently
       </h3>
       <p>
         An event management application built with Flutter, featuring event browsing and management.
