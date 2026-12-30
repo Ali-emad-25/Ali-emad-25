@@ -122,9 +122,13 @@
         <a href="https://github.com/Ali-emad-25/Prime">
           <img src="https://img.shields.io/badge/View_Repository-64748B?style=for-the-badge&logo=github&logoColor=white" alt="View Prime Repository" />
         </a>
+        <a href="https://drive.google.com/drive/folders/16tR5cIryR77P77E-dFvuQjm5ifFkNbpH?usp=drive_link">
+          <img src="https://img.shields.io/badge/Download_APK-3D8B72?style=for-the-badge&logo=android&logoColor=white" alt="Download Prime APK" />
+        </a>
       </p>
     </td>
   </tr>
+
   <tr>
     <td width="100%" valign="middle">
       <h3>
@@ -134,14 +138,20 @@
       <p>
         A movie and TV show discovery application built with Flutter, integrating TMDB API and Firebase Authentication.
       </p>
-      <p><em>Developed as a complete project during the Digital Egypt Pioneers Initiative (DEPI).</em></p>
+      <p>
+        <em>Developed as a complete project during the Digital Egypt Pioneers Initiative (DEPI).</em>
+      </p>
       <p>
         <a href="https://github.com/Ali-emad-25/MovieVerse">
-          <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View MovieVerse Repository" />
+          <img src="https://img.shields.io/badge/View_Repository-64748B?style=for-the-badge&logo=github&logoColor=white" alt="View MovieVerse Repository" />
+        </a>
+        <a href="https://drive.google.com/drive/folders/1JZlcbBknOCJysOkO0T25zo3VGT1Jr7Fi?usp=sharing">
+          <img src="https://img.shields.io/badge/Download_APK-3D8B72?style=for-the-badge&logo=android&logoColor=white" alt="Download MovieVerse APK" />
         </a>
       </p>
     </td>
   </tr>
+
   <tr>
     <td width="100%" valign="middle">
       <h3>
@@ -151,10 +161,15 @@
       <p>
         An event management application built with Flutter, featuring event browsing and management.
       </p>
-      <p><em>Completed as an assignment during my learning journey at Route Academy.</em></p>
+      <p>
+        <em>Completed as an assignment during my learning journey at Route Academy.</em>
+      </p>
       <p>
         <a href="https://github.com/Ali-emad-25/Evently">
-          <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Evently Repository" />
+          <img src="https://img.shields.io/badge/View_Repository-64748B?style=for-the-badge&logo=github&logoColor=white" alt="View Evently Repository" />
+        </a>
+        <a href="https://drive.google.com/drive/folders/1bCk4bG8EbvZJQoevcos4Ld3N7UlNag3U?usp=drive_link">
+          <img src="https://img.shields.io/badge/Download_APK-3D8B72?style=for-the-badge&logo=android&logoColor=white" alt="Download Evently APK" />
         </a>
       </p>
     </td>
