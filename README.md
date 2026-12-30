@@ -105,8 +105,8 @@
 <table>
   <tr>
     <td width="100%">
+      <img src="assets/prime.png" width="32" height="32" align="center" alt="Prime Logo" />
       <h3>
-        <img src="assets/prime.png" width="32" height="32" align="center" alt="Prime Logo" />
         Prime
       </h3>
       <p>
@@ -123,8 +123,8 @@
 
   <tr>
     <td width="100%">
+      <img src="assets/movieverse.png" width="32" height="32" align="center" alt="MovieVerse Logo" />
       <h3>
-        <img src="assets/movieverse.png" width="32" height="32" align="center" alt="MovieVerse Logo" />
         MovieVerse
       </h3>
       <p>
@@ -142,8 +142,8 @@
 
   <tr>
     <td width="100%">
+      <img src="assets/evently.png" width="32" height="32" align="center" alt="Evently Logo" />
       <h3>
-        <img src="assets/evently.png" width="32" height="32" align="center" alt="Evently Logo" />
         Evently
       </h3>
       <p>
