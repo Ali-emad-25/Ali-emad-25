@@ -1,8 +1,4 @@
-<!-- ==================== HEADER ==================== -->
-
-<p align="center">
-  <img src="assets/github-banner.png" width="100%" alt="Ali Emad - Flutter Mobile Application Developer" />
-</p>
+<!-- ========================= HEADER ========================= -->
 
 <h1 align="center">Hi, I'm Ali Emad 👋</h1>
 
@@ -13,14 +9,14 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Flutter-Mobile_Development-02569B?style=flat-square&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dart-Programming-0175C2?style=flat-square&logo=dart&logoColor=white" />
-  <img src="https://img.shields.io/badge/Clean-Architecture-00A6A6?style=flat-square" />
+  <img src="https://img.shields.io/badge/Flutter-Mobile_Development-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter Mobile Development" />
+  <img src="https://img.shields.io/badge/Dart-Programming-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart Programming" />
+  <img src="https://img.shields.io/badge/Clean_Architecture-00A6A6?style=flat-square" alt="Clean Architecture" />
 </p>
 
 <br/>
 
-<!-- ==================== ABOUT ==================== -->
+<!-- ========================= ABOUT ========================= -->
 
 <h2>👨‍💻 About Me</h2>
 
@@ -46,72 +42,80 @@
 
 <br/>
 
-<!-- ==================== SKILLS ==================== -->
+<!-- ========================= SKILLS ========================= -->
 
 <h2>🛠️ Technical Skills</h2>
 
-<h3>Languages & Frameworks</h3>
-
-<p>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-</p>
-
-<h3>State Management</h3>
-
-<p>
-  <img src="https://img.shields.io/badge/BLoC-00A6A6?style=for-the-badge&logo=bloc&logoColor=white" alt="BLoC" />
-  <img src="https://img.shields.io/badge/Cubit-00A6A6?style=for-the-badge&logo=flutter&logoColor=white" alt="Cubit" />
-</p>
-
-<h3>Architecture & Development</h3>
-
-<p>
-  <img src="https://img.shields.io/badge/Clean_Architecture-333333?style=flat-square" />
-  <img src="https://img.shields.io/badge/MVVM%20%2F%20MVC-333333?style=flat-square" />
-  <img src="https://img.shields.io/badge/Responsive_UI-333333?style=flat-square" />
-  <img src="https://img.shields.io/badge/Custom_Widgets-333333?style=flat-square" />
-  <img src="https://img.shields.io/badge/Animations-333333?style=flat-square" />
-  <img src="https://img.shields.io/badge/Form_Validation-333333?style=flat-square" />
-</p>
-
-<h3>Backend & Database</h3>
-
-<p>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
-  <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge" alt="REST API" />
-  <img src="https://img.shields.io/badge/Dio-0175C2?style=for-the-badge" alt="Dio" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Hive-FFC107?style=for-the-badge" alt="Hive" />
-</p>
-
-<h3>Tools</h3>
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Languages & Frameworks</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>State Management</h3>
+      <p>
+        <img src="https://img.shields.io/badge/BLoC-00A6A6?style=flat-square&logo=bloc&logoColor=white" alt="BLoC" />
+        <img src="https://img.shields.io/badge/Cubit-00A6A6?style=flat-square&logo=flutter&logoColor=white" alt="Cubit" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>Architecture & Development</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Clean_Architecture-333333?style=flat-square" alt="Clean Architecture" />
+        <img src="https://img.shields.io/badge/MVVM%20%2F%20MVC-333333?style=flat-square" alt="MVVM / MVC" />
+        <img src="https://img.shields.io/badge/Responsive_UI-333333?style=flat-square" alt="Responsive UI" />
+        <img src="https://img.shields.io/badge/Custom_Widgets-333333?style=flat-square" alt="Custom Widgets" />
+        <img src="https://img.shields.io/badge/Animations-333333?style=flat-square" alt="Animations" />
+        <img src="https://img.shields.io/badge/Form_Validation-333333?style=flat-square" alt="Form Validation" />
+      </p>
+    </td>
+    <td valign="top">
+      <h3>Backend & Database</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+        <img src="https://img.shields.io/badge/REST_API-009688?style=flat-square" alt="REST API" />
+        <img src="https://img.shields.io/badge/Dio-0175C2?style=flat-square" alt="Dio" />
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+        <img src="https://img.shields.io/badge/Hive-FFC107?style=flat-square" alt="Hive" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>Tools</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+        <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+        <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white" alt="Android Studio" />
+        <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+        <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
+        <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
-<!-- ==================== FEATURED PROJECTS ==================== -->
+<!-- ========================= PROJECTS ========================= -->
 
 <h2>🚀 Featured Projects</h2>
 
 <table>
   <tr>
-    <td width="100%">
-      <img src="assets/prime.png" width="32" height="32" align="center" alt="Prime Logo" />
+    <td width="100%" valign="middle">
       <h3>
-        Prime
+        <img src="assets/prime.png" width="38" height="38" align="center" alt="Prime Logo" />
+        &nbsp; Prime
       </h3>
       <p>
-        A modern e-commerce application built with Flutter, featuring product browsing,
-        authentication, shopping cart, and a clean shopping experience.
+        A modern e-commerce application built with Flutter, featuring product browsing, authentication, shopping cart, and a clean shopping experience.
       </p>
       <p>
         <a href="https://github.com/Ali-emad-25/Prime">
@@ -120,16 +124,14 @@
       </p>
     </td>
   </tr>
-
   <tr>
-    <td width="100%">
-      <img src="assets/movieverse.png" width="32" height="32" align="center" alt="MovieVerse Logo" />
+    <td width="100%" valign="middle">
       <h3>
-        MovieVerse
+        <img src="assets/movieverse.png" width="38" height="38" align="center" alt="MovieVerse Logo" />
+        &nbsp; MovieVerse
       </h3>
       <p>
-        A movie and TV show discovery application built with Flutter, integrating TMDB API
-        and Firebase Authentication.
+        A movie and TV show discovery application built with Flutter, integrating TMDB API and Firebase Authentication.
       </p>
       <p><em>Developed as a complete project during the Digital Egypt Pioneers Initiative (DEPI).</em></p>
       <p>
@@ -139,12 +141,11 @@
       </p>
     </td>
   </tr>
-
   <tr>
-    <td width="100%">
-      <img src="assets/evently.png" width="32" height="32" align="center" alt="Evently Logo" />
+    <td width="100%" valign="middle">
       <h3>
-        Evently
+        <img src="assets/evently.png" width="38" height="38" align="center" alt="Evently Logo" />
+        &nbsp; Evently
       </h3>
       <p>
         An event management application built with Flutter, featuring event browsing and management.
@@ -159,7 +160,9 @@
   </tr>
 </table>
 
-<!-- ==================== GITHUB STATS ==================== -->
+<br/>
+
+<!-- ========================= GITHUB STATS ========================= -->
 
 <h2>📊 GitHub Stats</h2>
 
@@ -178,7 +181,7 @@
 
 <br/>
 
-<!-- ==================== CONTACT ==================== -->
+<!-- ========================= CONTACT ========================= -->
 
 <h2 align="center">🤝 Connect With Me</h2>
 
@@ -193,8 +196,6 @@
     <img src="https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" />
   </a>
 </p>
-
-<br/>
 
 <p align="center">
   <strong>Building. Learning. Creating. 💙</strong>
