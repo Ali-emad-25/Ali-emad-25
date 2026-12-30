@@ -28,6 +28,7 @@ I'm a Flutter Developer passionate about turning ideas into functional and engag
 **State Management**
 
 - BLoC / Cubit
+- Provider
 
 **Architecture & Development**
 
