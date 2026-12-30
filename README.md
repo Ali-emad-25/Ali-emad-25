@@ -77,24 +77,34 @@ Event management mobile application built with Flutter.
 
 ## GitHub Stats
 
-\<p align="center">
-&#x20; \<img
-&#x20;   src="[https://github-stats-extended.vercel.app/api?username=Ali-emad-25&show_icons=true&hide_border=true&theme=github_dark](https://github-stats-extended.vercel.app/api?username=Ali-emad-25\&show_icons=true\&hide_border=true\&theme=github_dark)"
-&#x20;   height="165"
-&#x20;   alt="GitHub Stats"
-&#x20; />
-&#x20; \<img
-&#x20;   src="[https://github-stats-extended.vercel.app/api/top-langs/?username=Ali-emad-25&layout=compact&hide_border=true&theme=github_dark](https://github-stats-extended.vercel.app/api/top-langs/?username=Ali-emad-25\&layout=compact\&hide_border=true\&theme=github_dark)"
-&#x20;   height="165"
-&#x20;   alt="Top Languages"
-&#x20; />
-\</p>
+<p align="center">
+<img
+src="[https://github-stats-extended.vercel.app/api?username=Ali-emad-25&show_icons=true&hide_border=true&theme=github_dark](https://github-stats-extended.vercel.app/api?username=Ali-emad-25\&show_icons=true\&hide_border=true\&theme=github_dark)"
+height="165"
+alt="GitHub Stats"
+>
+<img
+src="[https://github-stats-extended.vercel.app/api/top-langs/?username=Ali-emad-25&layout=compact&hide_border=true&theme=github_dark](https://github-stats-extended.vercel.app/api/top-langs/?username=Ali-emad-25\&layout=compact\&hide_border=true\&theme=github_dark)"
+height="165"
+alt="Top Languages"
+/>
+</p>
 
 ---
 
 ## Connect With Me
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/ali-emad-dev](https://www.linkedin.com/in/ali-emad-dev)" target="\_blank">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="mailto\:ali.emad.work25\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   \</a>   \<a href="[https://www.upwork.com/freelancers/\~015c2e672a0bc6c8ad](https://www.upwork.com/freelancers/~015c2e672a0bc6c8ad)">     \<img src="[https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white](https://img.shields.io/badge/Upwork-14A800?style=for-the-badge\&logo=upwork\&logoColor=white)" alt="Upwork" />   \</a> \</p>
+<p align="center"> 
+  <a href="[https://www.linkedin.com/in/ali-emad-dev](https://www.linkedin.com/in/ali-emad-dev)" target="\_blank"> 
+    <img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
+  </a>
+  <a href="mailto\:ali.emad.work25\@gmail.com">
+    <img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />
+  </a>
+  <a href="[https://www.upwork.com/freelancers/\~015c2e672a0bc6c8ad](https://www.upwork.com/freelancers/~015c2e672a0bc6c8ad)">
+    <img src="[https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white](https://img.shields.io/badge/Upwork-14A800?style=for-the-badge\&logo=upwork\&logoColor=white)" alt="Upwork" />
+  </a>
+</p>
 
 ---
 
